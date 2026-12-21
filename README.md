@@ -6,7 +6,7 @@ This note summarizes three topics I learned in the PBEL IBM classes: IBM Watson 
 |---|---|---|
 | **Text to Speech (TTS)** | Convert written text into spoken audio with IBM Watson Text to Speech. | Send text to the Watson service using a `POST` request and choose an output audio format and voice. The service returns audio that can be saved and played. This is useful for voice-based apps, accessibility, and reading text aloud. |
 | **Speech to Text (STT)** | Convert recorded speech into written text with IBM Watson Speech to Text. | Send an audio file to the Watson service using a `POST` request with the appropriate audio content type. The service analyzes the audio and returns a transcription. This is useful for captions, voice commands, and turning recordings into text. |
-| **Cloudant and Postman** | Create a Cloudant database and documents, then use Postman to authenticate and work with the data. | After creating a database, request an IBM Cloud IAM access token in Postman and use it as a Bearer token for Cloudant requests. A `POST` request to the database can create a document; use the document ID returned in the response in a `GET` request to retrieve and view that document. |
+| **Cloudant and Postman** | Create a Cloudant service and database and documents, then use Postman to authenticate and work with the data. | After creating a database, request an IBM Cloud IAM access token in Postman and use it as a Bearer token for Cloudant requests. A `POST` request to the database can create a document; use the document ID returned in the response in a `GET` request to retrieve and view that document. |
 
 ## Cloudant and Postman: workflow
 
@@ -16,8 +16,9 @@ This note summarizes three topics I learned in the PBEL IBM classes: IBM Watson 
 
    ```json
    {
-     "title": "My first document",
-     "note": "Created while learning Cloudant"
+     "_id": "2df6d5ffg6sdf4"
+     "title":"harshit",
+     "department": "computer_science_and_engineering"
    }
    ```
 
