@@ -16,8 +16,9 @@ This note summarizes three topics I learned in the PBEL IBM classes: IBM Watson 
 
    ```json
    {
-     "title": "My first document",
-     "note": "Created while learning Cloudant"
+     "_id": "2df6d5ffg6sdf4"
+     "title":"harshit",
+     "department": "computer_science_and_engineering"
    }
    ```
 
