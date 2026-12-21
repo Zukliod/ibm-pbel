@@ -1,0 +1,6 @@
+curl -X POST -u "apikey:9lerhawB_qA7WWtnSqwUr8EhPZCeP5f6JMF_eBLpGR_I" \
+--header "Content-Type: application/json" \
+--header "Accept: audio/wav" \
+--data "{\"text\":\"my name is harshit. harshit is learning cloud computing from pbel\"}" \
+--output text2speechharshit.wav \
+"https://api.au-syd.text-to-speech.watson.cloud.ibm.com/instances/8b08042e-35a8-444c-86b4-551cad910146/v1/synthesize?voice=en-US_MichaelV3Voice"
